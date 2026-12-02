@@ -1,0 +1,4 @@
+**/bsps/** linguist-vendored
+**/deps/** linguist-vendored
+*.s linguist-vendored
+*.S linguist-vendored
