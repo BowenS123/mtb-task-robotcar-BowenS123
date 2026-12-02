@@ -1,3 +1,22 @@
-**Autonoom Rijdende Auto met PSoC6**
+# Autonoom rijdende auto met PSoC 6
 
-Dit project implementeert een autonoom rijdende auto op basis van een PSoC6-microcontroller die een U-vormig parcours kan afleggen, obstakels kan ontwijken en reageert op verschillende sensoren zoals CapSense, IMU en ultrasoon sensoren. De auto ontvangt afstands- en rotatie-instructies via CapSense en voert deze nauwkeurig uit terwijl hij zich aanpast aan de omgeving.
+Een autonoom rijdende auto op basis van een **PSoC 6-microcontroller**. De auto rijdt een U-vormig parcours, ontwijkt obstakels en reageert op verschillende sensoren.
+
+## Functies
+
+- Afstand en draaihoek instellen via **CapSense** (aanraakknoppen/slider)
+- Rotatie nauwkeurig uitvoeren met een **IMU**
+- Obstakels detecteren met **ultrasone sensoren**
+- Zich aanpassen aan de omgeving tijdens het rijden
+
+## Structuur
+
+| Map | Inhoud |
+| --- | --- |
+| `FINAL_CAR/` | ModusToolbox-project van de afgewerkte auto (`main.c`, `Makefile`, BSP) |
+
+## Gebruikte tools
+
+- Infineon PSoC 6
+- ModusToolbox
+- C
